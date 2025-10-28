@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Calculator</h1>
+    <input type="number" id="number1" value="0">
+    <br><br>
+    <input type="number" id="number2" value="0">
+    <br><br>
+    <input type="number" id="number3" value="0">
+    <br><br>
+    <input type="number" id="number4" value="0">
+    <br><br>
+    <button onclick="Addition()">Add</button>
+    <br><br>
+    <button onclick="Subtraction()">Sub</button>
+    <br><br>
+    <button onclick="Multiplication()">Mul</button>
+    <br><br>
+    <button onclick="Division()">Div</button>
+    <br><br>
+    <p id="Result">
+    </p>
+    <script>
+        function Addition() {
+            document.getElementById("Result").innerHTML = parseInt(document.getElementById("number1").value) + parseInt(document.getElementById("number2").value) + parseInt(document.getElementById("number3").value) + parseInt(document.getElementById("number4").value)
+        }
+        function Subtraction() {
+            document.getElementById("Result").innerHTML = parseInt(document.getElementById("number1").value) - parseInt(document.getElementById("number2").value) - parseInt(document.getElementById("number3").value) - parseInt(document.getElementById("number4").value)
+        }
+        function Multiplication() {
+            document.getElementById("Result").innerHTML = parseInt(document.getElementById("number1").value) * parseInt(document.getElementById("number2").value) * parseInt(document.getElementById("number3").value) * parseInt(document.getElementById("number4").value)
+        }
+        function Division() {
+            document.getElementById("Result").innerHTML = parseInt(document.getElementById("number1").value) / parseInt(document.getElementById("number2").value) / parseInt(document.getElementById("number3").value) / parseInt(document.getElementById("number4").value)
+        }
+    </script>
+</body>
+</html>
